@@ -59,4 +59,4 @@ En la última revisión, compilación y lint terminaron correctamente; la aplica
 
 Los registros de facturación, el respaldo SQLite y los PDF se mantienen locales y se excluyen de Git: `data/invoices.json`, archivos `*.sqlite` y `*.pdf`. También se excluyen `node_modules` y `dist`. No subas datos reales de clientes, la base SQLite ni facturas PDF a un repositorio público.
 
-El proyecto todavía no tiene un repositorio Git ni una dirección remota de GitHub configurados. Para publicarlo falta elegir si se crea un repositorio privado nuevo o se usa uno existente. Hasta entonces, el código y la copia de respaldo permanecen en esta carpeta y la aplicación local puede seguir usándose.
+El código fuente está publicado en el repositorio público [FalconDonDanny/proyecto-factura](https://github.com/FalconDonDanny/proyecto-factura), en la rama `main`. La base de datos, el JSON con registros y los PDF no se subieron. La carpeta local conserva esos datos y la aplicación puede seguir usándose sin conexión a GitHub.
